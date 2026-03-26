@@ -1,0 +1,1 @@
+nois era duro
